@@ -15,6 +15,16 @@ I'm a final-year B.E. (AI & ML) student at Muffakham Jah College of Engineering 
 
 ---
 
+## Engineering pulse
+
+<p align="center">
+  <img src="./assets/engineering-pulse.svg" alt="Public GitHub repository metrics, latest public repository activity and primary languages when available" width="100%" />
+</p>
+
+GitHub public repository snapshot, excluding this profile repository. Project activity and languages reflect public repository metadata, not private contributions or lines of code.
+
+---
+
 ## Selected engineering projects
 
 A few repositories that show my approach to research, implementation and testing.
