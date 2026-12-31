@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="270" viewBox="0 0 1200 270" role="img" aria-labelledby="title desc">
+<title id="title">Abid Shareef — AI systems and software engineering</title>
+<desc id="desc">A dark observatory-inspired header with red orbital paths and a concise technical identity.</desc>
+<defs><pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#292A2D" stroke-width="1"/></pattern><clipPath id="frame"><rect x="0" y="0" width="1200" height="270" rx="16"/></clipPath></defs>
+<g clip-path="url(#frame)">
+<rect width="1200" height="270" fill="#0B0B0C"/><rect width="1200" height="270" fill="url(#grid)" opacity="0.45"/>
+<path d="M 780 -70 L 1200 350 M 840 -70 L 1260 350" stroke="#242427" fill="none" stroke-width="1"/>
+<g transform="translate(980 135)" fill="none">
+<circle r="114" stroke="#34363A" stroke-width="1.2"/><circle r="80" stroke="#34363A" stroke-width="1"/><circle r="44" stroke="#34363A" stroke-width="1" stroke-dasharray="3 6"/>
+<ellipse rx="143" ry="56" transform="rotate(-31)" stroke="#E84C60" stroke-width="1.7"/><ellipse rx="143" ry="56" transform="rotate(31)" stroke="#7F343D" stroke-width="1.1"/>
+<path d="M-12 0H12M0-12V12" stroke="#F4F3EE" stroke-width="1.5"/><circle cx="114" cy="0" r="4.5" fill="#E84C60" stroke="none"/><circle cx="-63" cy="93" r="3.2" fill="#F4F3EE" stroke="none"/>
+<path d="M0 -114 V-125M0 114V125M114 0H125M-114 0H-125" stroke="#66686E" stroke-width="1.2"/>
+</g>
+<rect x="43" y="40" width="36" height="4" rx="2" fill="#E84C60"/>
+<text x="91" y="46" fill="#C8C8CD" font-size="15" font-family="monospace" letter-spacing="3">SYSTEMS / RESEARCH / PRODUCT</text>
+<text x="44" y="111" fill="#F4F3EE" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="57" letter-spacing="-1.5">ABID SHAREEF</text>
+<text x="46" y="152" fill="#E84C60" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="600">AI systems &amp; software engineering</text>
+<text x="46" y="191" fill="#D0D0D4" font-family="Arial,Helvetica,sans-serif" font-size="18">Research ideas, tested software, practical products.</text>
+<path d="M46 218H720" stroke="#34363A" stroke-width="1"/><text x="46" y="242" fill="#A7A9AD" font-family="monospace" font-size="14" letter-spacing="1">HYDERABAD, INDIA  /  B.E. AI/ML · 2027</text>
+</g><rect x="0.75" y="0.75" width="1198.5" height="268.5" rx="15.25" fill="none" stroke="#34363A" stroke-width="1.5"/>
+</svg>
