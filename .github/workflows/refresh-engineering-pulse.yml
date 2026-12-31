@@ -1,0 +1,42 @@
+name: Refresh engineering pulse
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 6 * * *"
+  push:
+    branches: [main]
+    paths:
+      - "scripts/refresh_profile.py"
+      - ".github/workflows/refresh-engineering-pulse.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: engineering-pulse
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v6
+      - name: Render public GitHub metrics
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 scripts/refresh_profile.py
+      - name: Commit generated card if changed
+        shell: bash
+        run: |
+          set -euo pipefail
+          if git diff --quiet -- assets/engineering-pulse.svg; then
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- assets/engineering-pulse.svg
+          git commit -m "chore(profile): refresh public engineering pulse"
+          git pull --rebase origin main
+          git push origin HEAD:main
