@@ -1,28 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="270" viewBox="0 0 1200 270" role="img" aria-labelledby="title desc">
-<title id="title">Abid Shareef — AI systems and software engineering</title>
-<desc id="desc">A dark observatory-inspired header with red orbital paths and a concise technical identity.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img" aria-labelledby="title desc">
+<title id="title">Abid Shareef | Applied AI systems and software engineering</title><desc id="desc">Original systems-lab illustration with a terminal, an AI pipeline and an animated orbit. Hyderabad, India, B.E. AI and ML, class of 2027.</desc>
+<defs><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" stroke="#2C2E33" stroke-width=".8" fill="none"/></pattern><clipPath id="frame"><rect width="1200" height="330" rx="16"/></clipPath></defs>
 <style>
-@keyframes telemetry-pulse { 0%,100% { opacity: 1; } 50% { opacity: .32; } }
-@keyframes orbit-sweep { 0% { stroke-dashoffset: 0; } 100% { stroke-dashoffset: -180; } }
-@media (prefers-reduced-motion: no-preference) {
-.telemetry { animation: telemetry-pulse 3s ease-in-out infinite; }
-.orbit-sweep { animation: orbit-sweep 18s linear infinite; }
-}
-</style><defs><pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#292A2D" stroke-width="1"/></pattern><clipPath id="frame"><rect x="0" y="0" width="1200" height="270" rx="16"/></clipPath></defs>
-<g clip-path="url(#frame)">
-<rect width="1200" height="270" fill="#0B0B0C"/><rect width="1200" height="270" fill="url(#grid)" opacity="0.45"/>
-<path d="M 780 -70 L 1200 350 M 840 -70 L 1260 350" stroke="#242427" fill="none" stroke-width="1"/>
-<g transform="translate(980 135)" fill="none">
-<circle r="114" stroke="#34363A" stroke-width="1.2"/><circle class="orbit-sweep" r="114" stroke="#E84C60" stroke-width="1.2" stroke-dasharray="30 150" opacity=".85"/><circle r="80" stroke="#34363A" stroke-width="1"/><circle r="44" stroke="#34363A" stroke-width="1" stroke-dasharray="3 6"/>
-<ellipse rx="143" ry="56" transform="rotate(-31)" stroke="#E84C60" stroke-width="1.7"/><ellipse rx="143" ry="56" transform="rotate(31)" stroke="#7F343D" stroke-width="1.1"/>
-<path d="M-12 0H12M0-12V12" stroke="#F4F3EE" stroke-width="1.5"/><circle class="telemetry" cx="114" cy="0" r="4.5" fill="#E84C60" stroke="none"/><circle cx="-63" cy="93" r="3.2" fill="#F4F3EE" stroke="none"/>
-<path d="M0 -114 V-125M0 114V125M114 0H125M-114 0H-125" stroke="#66686E" stroke-width="1.2"/>
-</g>
-<rect x="43" y="40" width="36" height="4" rx="2" fill="#E84C60"/>
-<text x="91" y="46" fill="#C8C8CD" font-size="15" font-family="monospace" letter-spacing="3">SYSTEMS / RESEARCH / PRODUCT</text>
-<text x="44" y="111" fill="#F4F3EE" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="57" letter-spacing="-1.5">ABID SHAREEF</text>
-<text x="46" y="152" fill="#E84C60" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="600">AI systems &amp; software engineering</text>
-<text x="46" y="191" fill="#D0D0D4" font-family="Arial,Helvetica,sans-serif" font-size="18">Research ideas, tested software, practical products.</text>
-<path d="M46 218H720" stroke="#34363A" stroke-width="1"/><text x="46" y="242" fill="#A7A9AD" font-family="monospace" font-size="14" letter-spacing="1">HYDERABAD, INDIA  /  B.E. AI/ML · 2027</text>
-</g><rect x="0.75" y="0.75" width="1198.5" height="268.5" rx="15.25" fill="none" stroke="#34363A" stroke-width="1.5"/>
-</svg>
+@keyframes packet{to{stroke-dashoffset:-240}}@keyframes breathe{0%,100%{opacity:1}50%{opacity:.35}}
+@media(prefers-reduced-motion:no-preference){.packet{animation:packet 12s linear infinite}.status{animation:breathe 3s ease-in-out infinite}}
+.label{font-family:monospace;font-size:13px;font-weight:500;letter-spacing:1.4px;fill:#A7A9AD}
+</style>
+<g clip-path="url(#frame)"><rect width="1200" height="330" fill="#0B0B0C"/><rect width="1200" height="330" fill="url(#grid)" opacity=".33"/>
+<path d="M0 285H1200M735 0V330" stroke="#282A2E" stroke-width="1"/>
+<rect x="43" y="41" width="8" height="8" rx="2" fill="#FF6477"/><text x="64" y="49" class="label" fill="#FF6477" style="fill:#FF6477">SYSTEMS LAB / 2027</text>
+<text x="43" y="113" font-family="Arial,Helvetica,sans-serif" font-size="63" font-weight="700" letter-spacing="-2" fill="#F4F3EE">ABID SHAREEF</text>
+<text x="46" y="153" font-family="Arial,Helvetica,sans-serif" font-weight="600" font-size="26" fill="#FF6477">Applied AI &amp; software engineering</text>
+<text x="46" y="190" font-family="Arial,Helvetica,sans-serif" font-size="19" fill="#CFD0D3">I build software around AI that can be inspected,</text><text x="46" y="216" font-family="Arial,Helvetica,sans-serif" font-size="19" fill="#CFD0D3">evaluated and improved.</text>
+<path d="M46 241H660" stroke="#41434A"/>
+<text x="46" y="264" class="label">HYDERABAD, INDIA  ·  B.E. AI/ML · 2027</text>
+<g transform="translate(976 156)" fill="none"><circle r="124" stroke="#34363A"/><circle r="97" stroke="#34363A" stroke-dasharray="3 6"/><ellipse rx="177" ry="65" transform="rotate(-30)" stroke="#693741" stroke-width="1.5"/><ellipse class="packet" rx="177" ry="65" transform="rotate(-30)" stroke="#FF6477" stroke-dasharray="24 216" stroke-width="2.5"/><ellipse rx="177" ry="65" transform="rotate(30)" stroke="#46474F"/><circle cx="124" cy="0" r="4" class="status" fill="#FF6477"/></g>
+<g transform="translate(777 74)"><rect width="380" height="177" rx="12" fill="#141518" stroke="#383B43" stroke-width="1.5"/><path d="M0 34H380" stroke="#383B43"/><circle cx="18" cy="17" r="4" fill="#FF6477"/><circle cx="31" cy="17" r="4" fill="#858891"/><circle cx="44" cy="17" r="4" fill="#4B4E54"/><text x="65" y="21" class="label" font-size="11" style="font-size:11px">RESEARCH CONSOLE</text><path d="M16 51V157" stroke="#34363A"/><g font-family="monospace" font-size="13"><text x="31" y="63" fill="#FF6477">$ inspect --problem</text><text x="31" y="86" fill="#ADB0B8">01  signals / constraints / assumptions</text><text x="31" y="109" fill="#F4F3EE">02  model / system / interface</text><text x="31" y="132" fill="#F4F3EE">03  evaluate / trace / reproduce</text><text x="31" y="155" fill="#ADB0B8">04  iterate</text><rect x="128" y="145" width="7" height="13" fill="#FF6477" class="status"/></g></g>
+<text x="45" y="308" class="label" style="fill:#C6C6CD;letter-spacing:.7px">RESEARCH  →  IMPLEMENTATION  →  EVIDENCE</text><text x="1156" y="308" text-anchor="end" class="label" style="fill:#FF6477">OPEN TO ENGINEERING / RESEARCH</text></g>
+<rect x=".75" y=".75" width="1198.5" height="328.5" rx="15.25" fill="none" stroke="#34363A" stroke-width="1.5"/></svg>
